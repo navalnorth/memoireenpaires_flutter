@@ -1,4 +1,4 @@
-package com.navalnorth.memoire_en_paires
+package com.navalnorthapps.memoire_en_paires
 
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine

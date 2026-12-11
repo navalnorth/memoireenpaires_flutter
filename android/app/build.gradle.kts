@@ -7,7 +7,7 @@ plugins {
 }
 
 android {
-    namespace = "com.navalnorth.memoire_en_paires"
+    namespace = "com.navalnorthapps.memoire_en_paires"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = "27.0.12077973"
 
@@ -21,11 +21,11 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.navalnorth.memoire_en_paires"
+        applicationId = "com.navalnorthapps.memoire_en_paires"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
-        versionCode = 5
-        versionName = "1.0.4"
+        versionCode = 20
+        versionName = "2.0.0"
     }
 
     val keystoreProperties = Properties()

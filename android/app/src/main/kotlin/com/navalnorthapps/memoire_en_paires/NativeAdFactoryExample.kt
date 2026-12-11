@@ -1,4 +1,4 @@
-package com.navalnorth.memoire_en_paires
+package com.navalnorthapps.memoire_en_paires
 
 import android.view.LayoutInflater
 import android.widget.Button
